@@ -1,6 +1,6 @@
 # Komentář k vyhlášce č. 132/2018 Sb., o přípravcích a pomocných prostředcích na ochranu rostlin
 
-Otevřený komentář k vyhlášce č. 132/2018 Sb. — § po §: doslovné znění, výklad, zmocnění a jeho meze, kazuistika, protiargumenty a praktický závěr; přípravky na ochranu rostlin, pomocné prostředky, označování a balení, etiketa, záznamy o používání přípravků, jedinečný identifikátor, odběr vzorků, zákon č. 326/2004 Sb., nařízení (ES) č. 1107/2009, přílohy 1–5
+Otevřený komentář k vyhlášce č. 132/2018 Sb. — § po §: doslovné znění, výklad, zmocnění a jeho meze, kazuistika, protiargumenty a praktický závěr; přípravků na ochranu rostlin, pomocné prostředky, označování a balení, etiketa, záznamy o používání přípravků, jedinečný identifikátor, odběr vzorků, zákon č. 326/2004 Sb., nařízení (ES) č. 1107/2009, přílohy 1–5
 
 Konsolidované znění: dokument e-Sbírky `SB-2018-00132_2023-07-01`.
 
